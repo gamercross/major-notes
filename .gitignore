@@ -1,0 +1,10 @@
+.DS_Store
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.hwp
+*.hwpx
+*.zip
+_진행.md

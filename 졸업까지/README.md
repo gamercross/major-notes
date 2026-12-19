@@ -1,12 +1,12 @@
 # 졸업까지 — 보안을 공부하며 학사를 마치는 기준과 할 일
 
-- 나는 컴퓨터공학 전공(2023 입학)이고, 서비스를 만들며 키가 새지 않는지 시험하기 · 이상한 입력 거르기 · 부르는 횟수 제한을 해 봤다.
+- 나는 컴퓨터정보 · 보안전공(2023 입학)이고, 서비스를 만들며 키가 새지 않는지 시험하기 · 이상한 입력 거르기 · 부르는 횟수 제한을 해 봤다.
 - 졸업은 학교 요건 · 보안 여덟 영역 · 자격증, 이 세 가지 눈으로 본다.
 - 지금 여덟 영역은 「해 봄」 4 · 「조금 해 봄」 2 · 「배움」 2다. 아래에 부족한 것과 채울 길을 적었다.
 
 **English summary**
 
-- I am a computer engineering student (entered 2023). In a service I built, I test that keys do not leak, reject bad input and limit request rates.
+- I am a Computer Information and Security major (entered 2023). In a service I built, I test that keys do not leak, reject bad input and limit request rates.
 - I track graduation through three lenses: school requirements, eight security areas, and certificates.
 - Today: 4 areas done, 2 tried a little, 2 learned only. Gaps and next steps are listed below.
 
@@ -27,11 +27,11 @@
 
 | 영역 | 지금 | 아직 모르는 것 | 채우는 길 | 언제 | 증거가 남을 곳 |
 |---|---|---|---|---|---|
-| 데이터 보안 | [해 봄](https://github.com/gamercross/oreum-gil/blob/f573c440aeb7b85b3adef4ffbf382da68519fffd/test/history.test.js#L201-L206) | 암호화 방식과 키를 다루는 원리 | 정보보안기사 공부 | 2028 | oreum-gil |
+| 데이터 보안 | [해 봄](https://github.com/gamercross/oreum-gil/blob/f573c440aeb7b85b3adef4ffbf382da68519fffd/test/history.test.js#L201-L206) | 암호화 방식과 키를 다루는 원리 | 백엔드 원리(TLS에서 키를 나누는 법) → 정보보안기사 | 2026 겨울 · 2028 | oreum-gil |
 | 소프트웨어 보안 | [해 봄](https://github.com/gamercross/oreum-gil/blob/f573c440aeb7b85b3adef4ffbf382da68519fffd/test/deploy.test.js#L38-L47) | 흔한 공격 종류를 빠짐없이 점검하는 법 | 매일 보는 취약점을 정리하며 oreum-gil에 대 보기 | 2026 겨울부터 | oreum-gil |
 | 부품 보안 | [해 봄](https://github.com/gamercross/oreum-gil/blob/f573c440aeb7b85b3adef4ffbf382da68519fffd/test/visit.test.js#L66-L72) | 부품의 취약점을 찾고 분석하는 법 | 위와 같음 | 2026 겨울부터 | oreum-gil |
 | 연결 보안 | [조금 해 봄](https://github.com/gamercross/oreum-gil/blob/f573c440aeb7b85b3adef4ffbf382da68519fffd/server/headers.js#L1-L7) | TLS가 손잡는 원리와 방화벽 · VPN | 백엔드 원리(TLS) → 네트워크관리사 2급 | ~ 2027-1 | 원리 책 · oreum-gil |
-| 시스템 보안 | [해 봄](https://github.com/gamercross/oreum-gil/blob/f573c440aeb7b85b3adef4ffbf382da68519fffd/server/limit.js) | 침입을 알아채고 대응하는 법 | 리눅스마스터 2급 → 정보보안기사 | 2027 · 2028 | oreum-gil |
+| 시스템 보안 | [해 봄](https://github.com/gamercross/oreum-gil/blob/f573c440aeb7b85b3adef4ffbf382da68519fffd/server/cloudflare.js#L44-L82) | 침입을 알아채고 대응하는 법 | 리눅스마스터 2급 → 정보보안기사 | 2027 · 2028 | oreum-gil |
 | 사람 보안 | [조금 해 봄](https://oreum-gil.oreum-gil.workers.dev/privacy#key) | 속임수(피싱)에 사람이 왜 당하는지 | 아직 정하지 않음 | 아직 정하지 않음 | 아직 정하지 않음 |
 | 조직 보안 | [배움](../2026-2/AI시대소프트웨어공학.md) | 위험을 평가하고 보안 규칙을 만드는 법 | 「AI시대 정보보안」 수업 → 정보보안기사 | 2028 | 이 저장소의 과목 장 |
 | 사회 보안 | [배움](../2026-2/AI시대소프트웨어공학.md) | 보안 관련 법과 사이버 범죄의 영향 | 「AI시대 정보보안」 수업 → 정보보안기사 | 2028 | 이 저장소의 과목 장 |
@@ -44,6 +44,7 @@
 `정함` = 내가 하기로 정한 것 · `안` = 아직 고르지 않았거나 학교 일정에 따라 바뀔 수 있는 것.
 
 **2026 겨울**
+- [ ] 다전공 신청하기 — 공지가 나오는 대로(신청하지 않으면 졸업할 수 없음) · `안`
 - [ ] 이산수학 (~ 2/28) · `정함`
 - [ ] 백엔드 원리 이론 일곱 (~ 2/28, TLS 포함) · `정함`
 - [ ] 자격증 공부 저장소 `cert-labs`의 빈 틀 만들기 (1월) · `정함`
@@ -52,7 +53,7 @@
 - [ ] 확률과 통계 시작 (여름까지) · `정함`
 - [ ] 네트워크관리사 2급 필기 · 실기 (5월 · 6월 무렵, 날짜는 2027 공고 전) · `정함`
 - [ ] 자격증으로 대신할 전공 과목 하나 고르기 · `안`
-- [ ] 다전공 고르고 신청하기 · 영어 인증 대체 신청하기 · `안`
+- [ ] 영어 인증 대체 신청하기 · `안`
 
 **2027 여름**
 - [ ] 리눅스마스터 2급 1차 (7/31) · `정함`

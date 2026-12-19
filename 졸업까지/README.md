@@ -80,7 +80,7 @@
 ## 4. 깃허브에 이렇게 쌓는다
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[수업 · 혼자 공부] --> B[major-notes]
   C[만든 것 · 시험] --> D[프로젝트 저장소]
   B --> E[졸업까지 장]

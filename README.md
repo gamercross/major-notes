@@ -4,6 +4,8 @@
 Plain-language notes on the major courses I took at university: when, and what I learned.
 
 - 전공 과목만 넣는다. 성적 · 사람 이름 · 강의자료 파일은 넣지 않는다.
+- 글과 그림, 그리고 내가 잰 숫자 표(csv)는 올려도 된다. 숫자 표에도 이름 · 파일 경로 · 비밀값은 넣지 않는다.
+  Text, pictures and tables of numbers I measured (csv) are fine here, as long as they hold no names, file paths or secrets.
 - 강의자료 문장 · 그림 · 시험 문제는 옮기지 않고 내 말로 요약했다.
 
 ## 한눈에
